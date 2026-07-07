@@ -1,4 +1,4 @@
-中文 | [English](README_EN.md)
+[한국어](README.md) | 中文 | [English](README_EN.md)
 
 # AI Berkshire - AI 时代的价值投资研究框架
 

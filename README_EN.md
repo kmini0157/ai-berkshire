@@ -1,4 +1,4 @@
-English | [中文](README.md)
+[한국어](README.md) | English | [中文](README.zh.md)
 
 # AI Berkshire — Value Investing Research Framework for the AI Era
 
