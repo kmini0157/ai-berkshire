@@ -104,6 +104,8 @@ $ARGUMENTS 에 대해 저품질 배제 지표 스크리닝을 실행하여, 일�
 
 ### 4단계: 결과 출력
 
+보고서를 `reports/{대상}-screen-{YYYYMMDD}.md` 에 저장한다(스크리닝 보고서는 reports/ 루트 디렉터리에 둔다). 예: `reports/KOSPI200-screen-20260707.md`
+
 #### 출력 형식
 
 ```markdown

@@ -170,13 +170,13 @@ python3 tools/financial_rigor.py verify-valuation \
 #### 보고서 구조
 
 ```
-一、핵심 데이터 한눈에 보기(한 페이지 표)
-二、이번 기간 가장 중요한 3가지 변화(500자 이내)
-三、경영진 어조와 약속 추적
-四、주석 속 숨은 정보
-五、핵심 질문(콘퍼런스콜 Q&A 정선)
-六、투자 논지와의 관계(보유 중인 경우)
-七、결론: 이 실적 보고서는 무엇을 바꿨는가?
+1. 핵심 데이터 한눈에 보기(한 페이지 표)
+2. 이번 기간 가장 중요한 3가지 변화(500자 이내)
+3. 경영진 어조와 약속 추적
+4. 주석 속 숨은 정보
+5. 핵심 질문(콘퍼런스콜 Q&A 정선)
+6. 투자 논지와의 관계(보유 중인 경우)
+7. 결론: 이 실적 보고서는 무엇을 바꿨는가?
 ```
 
 #### 결론이 반드시 명확히 답해야 할 것
@@ -188,7 +188,7 @@ python3 tools/financial_rigor.py verify-valuation \
 
 ### 7단계: 보고서 저장
 
-보고서를 `reports/{회사명}-earnings-{기간}.md`에 저장한다. 예: `reports/텐센트-earnings-2025Q4.md`
+보고서를 `reports/{회사명}/{회사명}-earnings-{기간}.md`에 저장한다(`reports/{회사명}/` 디렉터리가 없으면 생성). 예: `reports/텐센트/텐센트-earnings-2025Q4.md`
 
 ### 8단계: 데이터 표본 검증(발행 승인 프로세스)
 
@@ -197,7 +197,7 @@ python3 tools/financial_rigor.py verify-valuation \
 ```bash
 # Step 1 — 표본 검증 체크리스트 추출
 python3 ~/ai-berkshire/tools/report_audit.py extract \
-  --report reports/{회사명}-earnings-{기간}.md
+  --report reports/{회사명}/{회사명}-earnings-{기간}.md
 
 # Step 2 — 체크리스트 각 항목을 신뢰할 수 있는 소스에서 재확인(skills/financial-data.md 참조)
 
